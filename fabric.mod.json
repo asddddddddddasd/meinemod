@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kistentracker",
+  "version": "${version}",
+  "name": "Kisten-Tracker",
+  "description": "Zählt deine geöffneten Warzone-Kisten auf RandyMC. Inoffiziell.",
+  "authors": [
+    "Kisten-Tracker contributors"
+  ],
+  "license": "MIT",
+  "icon": "assets/kistentracker/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.kistentracker.KistenTrackerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
